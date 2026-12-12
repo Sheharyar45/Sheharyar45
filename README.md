@@ -34,7 +34,7 @@ I care about systems that scale and code that ships — not just prototype demos
 | Project | What it does | Stack |
 |---|---|---|
 | [**Aegis Relay**](https://github.com/Sheharyar45/aegis-relay) | Private agent control plane with durable context, adaptive model/tool routing, approvals, and live execution traces | TypeScript · React · SQLite · MCP · Hermes · Jev |
-| [**OneTrackpad**](https://github.com/Sheharyar45/OneTrackpad) | Open source macOS menu bar app that shares one trackpad and keyboard between two Macs, even on different Apple Accounts | Swift · Core Graphics · Network.framework · TLS · Bonjour |
+| [**OneTrackpad**](https://github.com/Sheharyar45/OneTrackpad) | Open source macOS app that shares one trackpad and keyboard between two Macs, over a custom encrypted UDP protocol built so packet loss doesn't freeze the pointer | Rust · Swift · UDP · Noise · Core Graphics |
 | [**DocRAG**](https://github.com/Sheharyar45/DocRAG) | Semantic search + RAG platform — sub-150ms retrieval over 10K+ docs | FastAPI · LangChain · Pinecone · Redis · AWS |
 | [**BrowserBuddy**](https://github.com/Sheharyar45/BrowserBuddy) | AI browser extension for QnA, similarity search & price comparison via MCP agents | LangGraph · FastAPI · React · Python |
 | [**Stockgram**](https://github.com/Sheharyar45/Stockgram) | Stock portfolio tracker + social network, hosted on GCP | Spring Boot · PostgreSQL · Redis · Java |
